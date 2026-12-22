@@ -7,18 +7,46 @@
 
 [![GitHub Followers](https://img.shields.io/github/followers/ZEROX2424?style=for-the-badge&color=0078D6&logo=github&labelColor=0D1117)](https://github.com/ZEROX2424?tab=followers)
 [![Total Stars](https://img.shields.io/github/stars/ZEROX2424?style=for-the-badge&color=A855F7&logo=github&labelColor=0D1117)](https://github.com/ZEROX2424?tab=repositories)
+[![PulseDesk Downloads](https://img.shields.io/github/downloads/ZEROX2424/PulseDesk/total?style=for-the-badge&color=2563EB&label=PulseDesk%20Downloads&labelColor=0D1117)](https://github.com/ZEROX2424/PulseDesk/releases)
 [![NovaPlayer Downloads](https://img.shields.io/github/downloads/ZEROX2424/NovaPlayer/total?style=for-the-badge&color=2EA043&label=NovaPlayer%20Downloads&labelColor=0D1117)](https://github.com/ZEROX2424/NovaPlayer/releases)
 
 <br/>
 
 **🎓 Computer Science Student & Native Systems Developer**  
-*Building fast, zero-bloat, 100% offline Windows apps & GPU-powered tools.*
+*Building fast, zero-bloat native Windows apps, serverless P2P tools & GPU-powered engines.*
 
 </div>
 
 ---
 
-### 🚀 Flagship Project — NovaPlayer
+### 🚀 Flagship Projects
+
+#### ⚡ PulseDesk — Serverless Pure-Rust Remote Desktop
+
+<div align="center">
+
+<a href="https://github.com/ZEROX2424/PulseDesk">
+  <img src="https://raw.githubusercontent.com/ZEROX2424/PulseDesk/main/assets/banner.png" alt="PulseDesk Showcase" width="92%" />
+</a>
+
+<br/><br/>
+
+[![Latest Release](https://img.shields.io/github/v/release/ZEROX2424/PulseDesk?style=for-the-badge&color=38BDF8&label=Latest%20Release&labelColor=0D1117)](https://github.com/ZEROX2424/PulseDesk/releases/latest)
+[![Portable Size](https://img.shields.io/badge/Portable%20Size-1.55%20MB-2563EB?style=for-the-badge&labelColor=0D1117)](https://github.com/ZEROX2424/PulseDesk/releases/latest)
+[![Stars](https://img.shields.io/github/stars/ZEROX2424/PulseDesk?style=for-the-badge&color=A855F7&labelColor=0D1117)](https://github.com/ZEROX2424/PulseDesk/stargazers)
+[![License: MIT / Apache-2.0](https://img.shields.io/badge/License-MIT%20%2F%20Apache--2.0-2EA043?style=for-the-badge&labelColor=0D1117)](https://github.com/ZEROX2424/PulseDesk/blob/main/LICENSE-MIT)
+
+</div>
+
+| Component | Details |
+| :--- | :--- |
+| **Core Engine** | **100% Pure Rust** (`QUIC TLS 1.3`, `egui` + `glow` OpenGL), **`1.55 MB`** portable EXE — zero accounts, zero servers, zero paywalls |
+| **Video & Audio** | DXGI Desktop Duplication (+ GDI fallback), hybrid `4:4:4` dirty-rect codec, WASAPI loopback `IMA-ADPCM` audio |
+| **Standout Features** | `INV-...` reverse invites, `3.5 s` Owner Mouse Priority Guard, live topmost Pen/Laser (`WDA_EXCLUDEFROMCAPTURE`), drag-and-drop & `CF_HDROP` sync |
+
+<br/>
+
+#### 🎬 NovaPlayer — Native Rust Media Player
 
 <div align="center">
 
